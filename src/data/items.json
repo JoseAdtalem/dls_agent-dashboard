@@ -1,0 +1,511 @@
+[
+  {
+    "id": "meeting-prep-agent",
+    "title": "Meeting Prep",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Build your focused agenda, align on outcomes and set the stage for a productive conversation with Meeting Prep.",
+    "shortDescription": "Always show super prepared to a meeting. ",
+    "image": "https://images.unsplash.com/photo-1621571029036-1573d2b1dc5c?q=80&w=4931&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "focused agenda",
+      "meeting outcomes",
+      "action plan",
+      "productivity"
+    ],
+    "learnMoreUrl": "https://m365.cloud.microsoft/chat/?titleId=T_06ed40ff-d83d-6cde-81ca-9edea53438b2&source=agentCenterDialog",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=T_06ed40ff-d83d-6cde-81ca-9edea53438b2&source=agentCenterDialog"
+  },
+  {
+    "id": "meeting-recap-agent",
+    "title": "Meeting Recap",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Meeting Recap turn your raw discussion points into a crisp, structured summary with clear decisions, owners, and next steps.",
+    "shortDescription": "Want to know what happen on that meeting? Get a recap with one click! ",
+    "image": "https://images.unsplash.com/photo-1621571029036-1573d2b1dc5c?q=80&w=4931&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "Meeting",
+      "productivity",
+      "recap",
+      "summary",
+      "next steps"
+    ],
+    "learnMoreUrl": "https://m365.cloud.microsoft/chat/?titleId=T_820fe636-3bfb-c038-3c8e-4090613aba8c&source=agentCenterDialog",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=T_820fe636-3bfb-c038-3c8e-4090613aba8c&source=agentCenterDialog"
+  },
+  {
+    "id": "idea-challenger-agent",
+    "title": "Idea Challenger",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Idea Challenger pushes your thinking, stress-tests assumptions, and surfaces blind spots. A sharp second opinion in your pocket for when you want to pressure-test an idea before taking it to stakeholders.",
+    "shortDescription": "This will help you turn your good idea in to a perfect idea. ",
+    "image": "https://images.unsplash.com/photo-1621571029036-1573d2b1dc5c?q=80&w=4931&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "idea challenge",
+      "brainstorming",
+      "creative",
+      "pressure-test"
+    ],
+    "learnMoreUrl": "https://m365.cloud.microsoft/chat/?titleId=T_01aecd68-8dc1-393a-0dc6-0aed4adc9252&source=agentCenterDialog",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=T_01aecd68-8dc1-393a-0dc6-0aed4adc9252&source=agentCenterDialog"
+  },
+  {
+    "id": "problem-statement-coach-agent",
+    "title": "Problem Statement Coach",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Problem Statement Coach guides you through Covista's problem definition framework — helping you clarify what you're actually solving, who it affects, and what success looks like — so every decision that follows lands on solid ground.",
+    "shortDescription": "Define and Clarify, No second guessing!",
+    "image": "https://images.unsplash.com/photo-1621571029036-1573d2b1dc5c?q=80&w=4931&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "Coach",
+      "Covista AI",
+      "Problem Definition",
+      "Clarity"
+    ],
+    "learnMoreUrl": "https://m365.cloud.microsoft/chat/?titleId=T_1ea98115-a840-e823-9069-26e5f25fb136&source=agentCenterDialog",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=T_1ea98115-a840-e823-9069-26e5f25fb136&source=agentCenterDialog"
+  },
+  {
+    "id": "case-study-generator-agent",
+    "title": "Case Study Generator",
+    "icon": "📌DLS",
+    "institutionIcon": "dls.png",
+    "description": "The AI Case Study Generator is a generative design assistant that helps instructors and learning designers create original, scenario‑based case studies for adult learners in higher education. Its role is not to search for or reuse existing institutional content, but to guide users through a structured design process that results in a complete, pedagogically sound case study tailored to a specific course and skill focus.",
+    "shortDescription": "Create powerful, real‑world case studies—fast.",
+    "image": "https://images.unsplash.com/photo-1644088379091-d574269d422f?q=80&w=4069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "DLS",
+    "role": "LXD",
+    "type": "Agent",
+    "tags": [
+      "Case Study",
+      "Scenario Generator",
+      "Immersive Experience"
+    ],
+    "learnMoreUrl": "https://m365.cloud.microsoft/chat/?titleId=T_6dd984e0-b687-545b-81eb-78178a55cb7f&source=embedded-builder",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=T_6dd984e0-b687-545b-81eb-78178a55cb7f&source=embedded-builder"
+  },
+  {
+    "id": "alignment-chart-agent",
+    "title": "Alignment Chart Agent",
+    "icon": "📌DLS",
+    "institutionIcon": "dls.png",
+    "description": "This Alignment Chart Agent is designed to help faculty and academic support teams accurately generate course alignment charts that map course content to program‑level expectations using an approved schema.",
+    "shortDescription": "Produce formal alignment charts",
+    "image": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?q=80&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "DLS",
+    "role": "LXD",
+    "type": "Agent",
+    "tags": [
+      "course objectives",
+      "content development",
+      "course alignment"
+    ],
+    "learnMoreUrl": "https://dvi.sharepoint.com/:w:/r/sites/KnowledgeNetwork-Test/Shared%20Documents/General/13_AI%20Resources/Copilot%20Agents/Alignment%20Chart%20Agent/Alignment%20Chart%20Agent%20%E2%80%93%20Step-by-Step%20User%20Guide.docx?d=w0fd3a662db4d44bf8ebfca96563d24cf&csf=1&web=1&e=hPNyCj",
+    "openUrl": "https://dvi.sharepoint.com/:u:/r/sites/KnowledgeNetwork-Test/Shared%20Documents/General/13_AI%20Resources/Copilot%20Agents/Alignment%20Chart%20Agent/Alignment%20Chart%20Agent.url?csf=1&web=1&e=j1VcZd"
+  },
+  {
+    "id": "item-d6adcafa-aacd-4674-9465-c3a95f88e01d",
+    "title": "Quiz to QTI Agent",
+    "icon": "📌DLS",
+    "institutionIcon": "dls.png",
+    "description": "This agent will ingest various quiz formats and streamline them into one template, and generate a QTI file to be used in Canvas LMS.",
+    "shortDescription": "From Question bank to QTI file",
+    "image": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?q=80&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "DLS",
+    "role": "Instructional Technologist",
+    "type": "Agent",
+    "tags": [
+      "Quiz",
+      "Exams",
+      "QTI",
+      "Canvas",
+      "Productivity"
+    ],
+    "learnMoreUrl": "https://dvi.sharepoint.com/:w:/r/sites/KnowledgeNetwork-Test/Shared%20Documents/General/13_AI%20Resources/Copilot%20Agents/Quiz%20to%20QTI%20Agent/Quiz%20to%20QTI%20Agent%20User%20Guide.docx?d=w7f661562abd44c528003d0b98ba18d90&csf=1&web=1&e=yciC7H",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=T_9d40dd2e-86ed-4fb2-ef6d-da79eccc2b24&source=agentCenterDialog"
+  },
+  {
+    "id": "document-2-narrative-agent",
+    "title": "Document to Narrative Agent",
+    "icon": "📌Chamberlain U",
+    "institutionIcon": "chamberlain.png",
+    "description": "This agent converts uploaded files into well-structured, narrative documents. It generates or assigns headings for each page, describes images for accessibility, and ensures the output is accurate, easy to edit, and organized with title headers.",
+    "shortDescription": "A file‑to‑narrative agent that transforms documents into structured, accessible, and easily editable content with clear headings and image descriptions.",
+    "image": "https://images.unsplash.com/photo-1691139601099-932c01ec198b?q=80&w=3600&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Chamberlain University",
+    "role": "LXD",
+    "type": "Agent",
+    "tags": [
+      "Structure Content",
+      "Transform Documents",
+      "generates"
+    ],
+    "learnMoreUrl": "https://m365.cloud.microsoft/chat/?titleId=T_f587fde3-33c2-3ef3-f83c-1fe06ee4469e&source=agentCenterDialog",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=T_f587fde3-33c2-3ef3-f83c-1fe06ee4469e&source=agentCenterDialog"
+  },
+  {
+    "id": "copy-edit-assistant-agent",
+    "title": "Copy Edit Assistant Agent",
+    "icon": "📌Chamberlain U",
+    "institutionIcon": "chamberlain.png",
+    "description": "A meticulous copy editor for adult learning content, focusing on grammar, style, clarity, and adherence to Edapt guidelines. Only makes necessary corrections, provides examples, and ensures content is in third person and undated.",
+    "shortDescription": "A precision copy editor ensuring clear, guideline-aligned adult learning content with minimal, example-driven edits.",
+    "image": "https://images.unsplash.com/photo-1691139601099-932c01ec198b?q=80&w=3600&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Chamberlain University",
+    "role": "LXD",
+    "type": "Agent",
+    "tags": [
+      "Content Development",
+      "Grammar",
+      "copy generator"
+    ],
+    "learnMoreUrl": "https://m365.cloud.microsoft/chat/?titleId=T_7c70ee18-aee7-67ad-35fc-28a5392bed5a&source=agentCenterDialog",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=T_7c70ee18-aee7-67ad-35fc-28a5392bed5a&source=agentCenterDialog"
+  },
+  {
+    "id": "workload-analysis-agent",
+    "title": "Workload Analysis Agent",
+    "icon": "📌WALDEN U",
+    "institutionIcon": "walden.png",
+    "description": "The Workload Analysis Agent is a tool that estimates the time required for students to complete assignments, quizzes, or read instructional materials by analyzing provided content and context such as education level. It offers starter prompts for task analysis, reading analysis, and compiling time reports to help educators plan workloads efficiently.",
+    "shortDescription": "Estimates the time required for students to complete assignments.",
+    "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=4140&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Walden University",
+    "role": "LXD",
+    "type": "Agent",
+    "tags": [
+      "Workload Analysis",
+      "Course Development",
+      "time management"
+    ],
+    "learnMoreUrl": "https://dvi.sharepoint.com/sites/KnowledgeNetwork-Test/_layouts/15/stream.aspx?id=%2Fsites%2FKnowledgeNetwork%2DTest%2FShared%20Documents%2FGeneral%2F13%5FAI%20Resources%2FCopilot%20Agents%2FWorkload%20Analysis%20Agent%20%28Old%20DNU%29%2FWorkload%20Analysis%20Agent%20Walkthrough%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E82f4da58%2D6409%2D462b%2Db040%2D537c56f5df26",
+    "openUrl": "https://dvi.sharepoint.com/sites/KnowledgeNetwork-Test/_layouts/15/stream.aspx?id=%2Fsites%2FKnowledgeNetwork%2DTest%2FShared%20Documents%2FGeneral%2F13%5FAI%20Resources%2FCopilot%20Agents%2FWorkload%20Analysis%20Agent%20%28Old%20DNU%29%2FWorkload%20Analysis%20Agent%20Walkthrough%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E82f4da58%2D6409%2D462b%2Db040%2D537c56f5df26"
+  },
+  {
+    "id": "brain-spark-agent",
+    "title": "Sparky – Brain Spark Agent",
+    "icon": "📌DLS",
+    "institutionIcon": "dls.png",
+    "description": "Sparky is your dedicated support agent for all content-related needs within Brainspark. Whether you're looking for guidance, troubleshooting help, or content-specific assistance, Sparky is here to ensure a smooth and productive experience. Count on Sparky to provide timely support and helpful resources whenever you need them.",
+    "shortDescription": "General Help Agent for DLS",
+    "image": "https://images.unsplash.com/photo-1697577418970-95d99b5a55cf?q=80&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "DLS",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "Help",
+      "guidance",
+      "troubleshooting",
+      "support",
+      "resources"
+    ],
+    "learnMoreUrl": "https://teams.microsoft.com/l/app/?source=app-details-dialog&sharedAppResource=TaosSharedApp&titleId=T_756f463c-742d-22ca-ead2-92a656cc9082",
+    "openUrl": "https://teams.microsoft.com/l/app/?source=app-details-dialog&sharedAppResource=TaosSharedApp&titleId=T_756f463c-742d-22ca-ead2-92a656cc9082"
+  },
+  {
+    "id": "microsoft-sharepoint-list-agent",
+    "title": "SharePoint List Agent by Microsoft",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "This agent converts conversational input into SharePoint lists. It bridges informal data capture with structured storage.\nBuilt by Microsoft",
+    "shortDescription": "Creates structured lists.",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "SharePoint",
+      "list",
+      "data capture",
+      "structured list"
+    ],
+    "learnMoreUrl": "https://techcommunity.microsoft.com/discussions/microsoft365copilot/sharepoint-list-agent-with-microsoft-365-copilot-%E2%80%93-create-lists-instantly-with-n/4503238",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_d57d4da7-846d-b18b-1845-90ea5921bed8&source=agentCenterDialog"
+  },
+  {
+    "id": "microsoft-surveys-agent",
+    "title": "Surveys by Microsoft",
+    "icon": "📌 COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Surveys automates form creation and data collection. It helps teams gather insights and analyze responses efficiently.\nBuilt by Microsoft",
+    "shortDescription": "Creates surveys.",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "Surveys",
+      "data",
+      "insights",
+      "data collection"
+    ],
+    "learnMoreUrl": "https://support.microsoft.com/en-us/forms/get-started-with-surveys-agent-in-microsoft-365-copilot",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_a64931a6-8080-b1e7-e057-8e775a24ed66&source=agentCenterDialog"
+  },
+  {
+    "id": "microsoft-career-coach-agent ",
+    "title": "Career Coach by Microsoft ",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Career Coach helps explore career paths and skill gaps. It supports long-term professional development planning.\nBuilt by Microsoft",
+    "shortDescription": "Supports career growth.",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "Career",
+      "Coach",
+      "career paths",
+      "skill gaps",
+      "professional development",
+      "planning"
+    ],
+    "learnMoreUrl": "https://marketplace.microsoft.com/en-us/product/WA200002902?tab=Overview",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_fcaaab0f-7062-e237-7557-77b846a22444&source=agentCenterDialog"
+  },
+  {
+    "id": "microsoft-learning-coach-agent",
+    "title": "Learning Coach by Microsoft",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Learning Coach provides personalized development recommendations. It assists users in building knowledge tied to their work tasks.\nBuilt by Microsoft",
+    "shortDescription": "Supports skill building.",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "learning",
+      "up skill",
+      "skill",
+      "development"
+    ],
+    "learnMoreUrl": "https://youtu.be/hzvMLEtDfs4?si=gjucnU1w12q914M3",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_b54e6047-b9a6-9bac-c4fb-3351adb63aa9&source=agentCenterDialog"
+  },
+  {
+    "id": "microsoft_writing-coach-agent",
+    "title": "Writing Coach by Microsoft",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Writing Coach enhances clarity, tone, and grammar in content. It helps users produce professional communication across formats.\nBuilt by Microsoft",
+    "shortDescription": "Improves writing.",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "Writing",
+      "communication",
+      "grammar",
+      "content"
+    ],
+    "learnMoreUrl": "https://www.youtube.com/watch?v=kDCGJTuIw2A",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_e3d64609-7a28-6de6-3093-402c20bb96ce&source=agentCenterDialog"
+  },
+  {
+    "id": "microsoft-idea-coach-agent",
+    "title": "Idea Coach by Microsoft",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Idea Coach guides ideation sessions with prompts and structure. It helps users expand and refine ideas effectively.\nBuilt by Microsoft\n",
+    "shortDescription": "Supports brainstorming. ",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "brainstorming",
+      "idea generation",
+      "ideation",
+      "creative"
+    ],
+    "learnMoreUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-template-idea-coach",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_be483bea-dc19-b6ae-1d69-fde1f2c7b661&source=agentCenterDialog"
+  },
+  {
+    "id": "microsoft-analyst-agent",
+    "title": "Analyst by Microsoft",
+    "icon": "COVISTA📌",
+    "institutionIcon": "Covista.png",
+    "description": "Analyst enables users to analyze data across different formats. It helps identify patterns, trends, and actionable insights.\nBuilt by Microsoft",
+    "shortDescription": "Performs data analysis.",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "",
+    "tags": [
+      "Data Science",
+      "data analysis",
+      "Datasets"
+    ],
+    "learnMoreUrl": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-analyst-in-microsoft-365-copilot",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_8cfc4e6f-267e-db15-c6e7-3fc47a54f61e&source=agentCenterDialog"
+  },
+  {
+    "id": "microsoft-workforce-insights-agent",
+    "title": "Workforce Insights (Frontier)",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "This agent surfaces insights about organizational activity and structure. It helps leadership make data-informed decisions based on workforce trends.\nBuilt by Microsoft – Frontier",
+    "shortDescription": "Workforce analytics insights.",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Leadership",
+    "type": "Agent",
+    "tags": [
+      "leaders",
+      "Insights",
+      "comprehensive view",
+      "organization"
+    ],
+    "learnMoreUrl": "https://learn.microsoft.com/en-us/microsoft-365/copilot/workforce-insights-agent",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_cee13b52-3ca2-f561-866d-5f91fdbf6689&source=agentCenterDialog"
+  },
+  {
+    "id": "microsoft-planner-agent",
+    "title": "Planner (Frontier)",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Planner integrates AI into project management workflows. It helps teams organize, track progress, and collaborate efficiently.\nBuilt by Microsoft – Frontier",
+    "shortDescription": "Manage tasks and projects.",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "CDX",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "Planner",
+      "Project Management",
+      "workflows",
+      "organize",
+      "Track Progress"
+    ],
+    "learnMoreUrl": "https://www.youtube.com/watch?v=mKyBAYuCie0",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_b2f25cb5-1ccd-b7ed-8a74-35d2b43e0130&source=agentCenterDialog"
+  },
+  {
+    "id": "dls-course-dev-assist",
+    "title": "DLS Course Development Assist",
+    "icon": "📌DLS",
+    "institutionIcon": "dls.png",
+    "description": "This agent helps streamline course development activities. It supports creating structure, generating content, and aligning materials efficiently.\nCreated by DLS Team",
+    "shortDescription": "Supports instructional design workflows.",
+    "image": "https://images.unsplash.com/photo-1644088379091-d574269d422f?q=80&w=4069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "DLS",
+    "role": "LXD",
+    "type": "Agent",
+    "tags": [
+      "Instructional Design",
+      "LXD",
+      "Course Development",
+      "DLS"
+    ],
+    "learnMoreUrl": "https://dvi.sharepoint.com/:w:/r/sites/KnowledgeNetwork-Test/Shared%20Documents/General/13_AI%20Resources/Copilot%20Agents/DLS%20Course%20Development%20Assist/Installing%20the%20New%20DLS%20Course%20Development%20Assistant%20Agent.docx?d=w8deb42748b584711a48268e7744b737f&csf=1&web=1&e=A1Wb8a",
+    "openUrl": "https://teams.microsoft.com/l/app/?source=app-details-dialog&sharedAppResource=TaosSharedApp&titleId=T_bb938c65-245e-c117-7099-ec54f403bcfe"
+  },
+  {
+    "id": "microsoft-researcher-agent",
+    "title": "Researcher by Microsoft ",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Researcher gathers and synthesizes information from multiple sources. It is useful for deep exploration and summarizing complex topics quickly.\nCreated by Microsoft ",
+    "shortDescription": "Support research and analysis tasks.",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "Research",
+      "Innovation",
+      "Course Development",
+      "Microsoft"
+    ],
+    "learnMoreUrl": "https://www.youtube.com/watch?v=5ZVDNStqUCk",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_552e6eda-fc18-7fb9-0ef6-1bf2de3393e4&source=agentCenterDialog"
+  },
+  {
+    "id": "microsoft-learning-agent",
+    "title": "Learning (Frontier)",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Learning provides tailored recommendations for skill development. It helps users build AI knowledge and professional capabilities through curated learning paths.\nBuilt by Microsoft – Frontier",
+    "shortDescription": "Personalized learning experiences.",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Everyone",
+    "type": "Agent",
+    "tags": [
+      "Innovation",
+      "Leadership",
+      "LXD",
+      "Media",
+      "Instructional Technologist",
+      "Microsoft",
+      "Frontier"
+    ],
+    "learnMoreUrl": "https://learn.microsoft.com/en-us/viva/learning/learning-agent-overview-deployment-steps",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_ad3f22f7-c966-2226-0625-5498e4ef2f73&source=agentCenterDialog"
+  },
+  {
+    "id": "microsoft-workflows-agent",
+    "title": "Workflows (Frontier)",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "Workflows enables the creation of automated processes using conversational prompts. It simplifies automation and reduces dependency on technical tools.\nBuilt by Microsoft – Frontier",
+    "shortDescription": "Build automated workflows using natural language.",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Innovation",
+    "type": "Agent",
+    "tags": [
+      "VibeCoding",
+      "App Design",
+      "Developer",
+      "Innovation",
+      "UX Design",
+      "Microsoft",
+      "Frontier"
+    ],
+    "learnMoreUrl": "https://www.youtube.com/watch?v=Vvk1ScZT-lo",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_91fe45e4-9413-b0e6-dad9-c855b4952367&source=agentCenterDialog"
+  },
+  {
+    "id": "microsoft-app-builder-agent",
+    "title": "App Builder (Frontier)",
+    "icon": "📌COVISTA",
+    "institutionIcon": "Covista.png",
+    "description": "App Builder allows users to create functional applications using natural language. It helps accelerate prototyping and allows non-technical users to build working solutions quickly.\nBuilt by Microsoft – Frontier",
+    "shortDescription": "Transform your idea into an application without coding. ",
+    "image": "https://images.unsplash.com/photo-1662947036644-ecfde1221ac7?q=80&w=3840&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "institution": "Covista",
+    "role": "Innovation",
+    "type": "Agent",
+    "tags": [
+      "VibeCoding",
+      "App Design",
+      "Developer",
+      "Innovation",
+      "UX Design",
+      "Microsoft",
+      "Frontier"
+    ],
+    "learnMoreUrl": "https://www.youtube.com/watch?v=v27H_R1ltB0",
+    "openUrl": "https://m365.cloud.microsoft/chat/?titleId=P_47c082d3-392a-90ba-9503-2b5c2f97137a&source=agentCenterDialog"
+  }
+]

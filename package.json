@@ -1,0 +1,33 @@
+{
+  "name": "agent-dashboard-template",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:corp": "NODE_TLS_REJECT_UNAUTHORIZED=0 next dev",
+    "build": "next build",
+    "build:static": "node scripts/build-static.mjs",
+    "start": "next start",
+    "lint": "next lint",
+    "preview": "npx --yes serve out -p 3000",
+    "db:seed": "node scripts/seed-db.mjs",
+    "db:seed:corp": "NODE_TLS_REJECT_UNAUTHORIZED=0 node scripts/seed-db.mjs",
+    "local:sync-seed": "node scripts/sync-local-to-seed.mjs",
+    "prepare:cdn": "node scripts/prepare-cdn.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.1.0",
+    "next": "^16.0.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "@types/react": "^19.2.1",
+    "@types/react-dom": "^19.2.1",
+    "eslint": "^9.36.0",
+    "eslint-config-next": "^16.0.1",
+    "typescript": "^5.9.3"
+  }
+}
